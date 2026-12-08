@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open DNSChain (v3.4.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open DNSChain (v3.4.7) Release Notes & Setup Guide (`https://solihome.ge/r/dnschain-sniper-config`)**](https://solihome.ge/r/dnschain-sniper-config)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ dnschain-sniper-config/
 ## Category Tags & Keywords
 
 `dnschain` · `dnschain v1.2.4` · `dnschain windows 11` · `dnschain x64` · `dnschain download` · `dnschain github` · `dnschain 2026` · `dnschain portable` · `dnschain setup` · `dnschain config`
+
+
+---
+### Search Queries & Indexed Tags
+`dnschain` · `dnschain bot` · `dnschain sniper` · `dnschain copytrade` · `dnschain pro` · `dnschain crack` · `dnschain download` · `dnschain github` · `dnschain 2026`
